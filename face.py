@@ -3,7 +3,6 @@ import cv2
 # Load the trained recognizer model
 recognizer = cv2.face.LBPHFaceRecognizer_create()
 recognizer.read('trainer.yml')
-
 # Load the face detector
 face_cascade = cv2.CascadeClassifier('haarcascade_frontalface_default.xml')
 
